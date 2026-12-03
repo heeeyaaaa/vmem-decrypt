@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repo has moved to [github.com/NameNotMine/vmem-decrypt](https://github.com/NameNotMine/vmem-decrypt).** I got locked out of this account (heeeyaaaa), so this copy is no longer updated. Blog: https://heeeyaaa.pages.dev
+
 # vmem-decrypt
 
 Decrypt the encrypted data files of a **VMware Workstation / Fusion** virtual machine -
